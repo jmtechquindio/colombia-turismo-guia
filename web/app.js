@@ -46,11 +46,15 @@ function renderAll() {
 
   const parqGrid = document.getElementById("parques-grid");
   parqGrid.innerHTML = turismoData.parques_nacionales.map(p => `
-    <article class="card">
-      <h3>${p.nombre}</h3>
-      <div class="lema">📍 ${p.ubicacion}</div>
-      <p><strong>Ecosistema:</strong> ${p.ecosistema}</p>
-      <p>${p.nota_oficial}</p>
+    <article class="card card-with-img">
+      ${p.imagen ? `<img src="${p.imagen}" alt="${p.nombre}" class="card-img" loading="lazy" />` : ""}
+      <div class="card-body">
+        <h3>${p.nombre}</h3>
+        <div class="lema">📍 ${p.ubicacion}</div>
+        <p><strong>Ecosistema:</strong> ${p.ecosistema}</p>
+        <p>${p.nota_oficial}</p>
+        <small class="img-credit">Foto: Wikimedia Commons (CC)</small>
+      </div>
     </article>
   `).join("");
 
