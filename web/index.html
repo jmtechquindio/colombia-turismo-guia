@@ -16,21 +16,24 @@
         <img src="logo-guia-tour-full.svg" alt="guIA tour" class="logo-full-img" />
       </a>
       <ul class="nav-links">
-        <li><a href="#regiones">Regiones</a></li>
-        <li><a href="#pueblos">Pueblos Patrimonio</a></li>
-        <li><a href="#parques">Parques Nacionales</a></li>
-        <li><a href="#fuentes">Fuentes Oficiales</a></li>
+        <li><a href="#regiones" data-i18n="nav_regions">Regiones</a></li>
+        <li><a href="#pueblos" data-i18n="nav_towns">Pueblos Patrimonio</a></li>
+        <li><a href="#parques" data-i18n="nav_parks">Parques Nacionales</a></li>
+        <li><a href="#fuentes" data-i18n="nav_sources">Fuentes Oficiales</a></li>
       </ul>
-      <button id="open-chat-btn" class="btn-primary">💬 Asistente IA</button>
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-toggle" aria-label="Cambiar idioma">EN</button>
+        <button id="open-chat-btn" class="btn-primary" data-i18n="btn_ai">💬 Asistente IA</button>
+      </div>
     </nav>
 
     <div class="hero-content">
-      <span class="badge">Información 100% Verificada • Fuentes Oficiales</span>
-      <h1>Descubre la magia de <span>Colombia</span></h1>
-      <p>Explora las 6 regiones turísticas oficiales, los 18 Pueblos Patrimonio y los Parques Nacionales Naturales con la ayuda de nuestro asistente inteligente.</p>
+      <span class="badge" data-i18n="hero_badge">Información 100% Verificada • Fuentes Oficiales</span>
+      <h1 data-i18n="hero_title">Descubre la magia de <span>Colombia</span></h1>
+      <p data-i18n="hero_desc">Explora las 6 regiones turísticas oficiales, los 18 Pueblos Patrimonio y los Parques Nacionales Naturales con la ayuda de nuestro asistente inteligente.</p>
       <div class="hero-actions">
-        <a href="#regiones" class="btn-primary">Explorar Destinos</a>
-        <button id="hero-chat-btn" class="btn-secondary">Preguntar a guIA tour</button>
+        <a href="#regiones" class="btn-primary" data-i18n="hero_explore">Explorar Destinos</a>
+        <button id="hero-chat-btn" class="btn-secondary" data-i18n="hero_ask">Preguntar a guIA tour</button>
       </div>
     </div>
   </header>
@@ -38,39 +41,39 @@
   <main>
     <section id="regiones" class="section">
       <div class="section-header">
-        <h2>Las 6 Regiones Turísticas Oficiales</h2>
-        <p>Clasificación estratégica según ProColombia / Colombia Travel</p>
+        <h2 data-i18n="sec_regions_title">Las 6 Regiones Turísticas Oficiales</h2>
+        <p data-i18n="sec_regions_sub">Clasificación estratégica según ProColombia / Colombia Travel</p>
       </div>
       <div id="regiones-grid" class="grid-cards"></div>
     </section>
 
     <section id="pueblos" class="section alt-bg">
       <div class="section-header">
-        <h2>Red Turística de Pueblos Patrimonio</h2>
-        <p>18 municipios emblemáticos reconocidos por el MinCIT y FONTUR</p>
+        <h2 data-i18n="sec_towns_title">Red Turística de Pueblos Patrimonio</h2>
+        <p data-i18n="sec_towns_sub">18 municipios emblemáticos reconocidos por el MinCIT y FONTUR</p>
       </div>
       <div class="search-bar">
-        <input type="text" id="pueblo-search" placeholder="Buscar pueblo o departamento (ej. Boyacá, Barichara)..." />
+        <input type="text" id="pueblo-search" data-i18n-placeholder="search_placeholder" placeholder="Buscar pueblo o departamento (ej. Boyacá, Barichara)..." />
       </div>
       <div id="pueblos-grid" class="pueblos-grid"></div>
     </section>
 
     <section id="parques" class="section">
       <div class="section-header">
-        <h2>Parques Nacionales Naturales (Ecoturismo)</h2>
-        <p>Áreas protegidas destacadas habilitadas por Parques Nacionales Naturales de Colombia</p>
+        <h2 data-i18n="sec_parks_title">Parques Nacionales Naturales (Ecoturismo)</h2>
+        <p data-i18n="sec_parks_sub">Áreas protegidas destacadas habilitadas por Parques Nacionales Naturales de Colombia</p>
       </div>
       <div id="parques-grid" class="grid-cards"></div>
       <div class="recommendations-box">
-        <h3>📋 Recomendaciones Oficiales antes de viajar</h3>
+        <h3 data-i18n="sec_rec_title">📋 Recomendaciones Oficiales antes de viajar</h3>
         <ul id="recomendaciones-list"></ul>
       </div>
     </section>
 
     <section id="fuentes" class="section alt-bg">
       <div class="section-header">
-        <h2>Fuentes Oficiales Verificadas</h2>
-        <p>Todos los datos de este portal provienen de entidades oficiales del Estado colombiano</p>
+        <h2 data-i18n="sec_sources_title">Fuentes Oficiales Verificadas</h2>
+        <p data-i18n="sec_sources_sub">Todos los datos de este portal provienen de entidades oficiales del Estado colombiano</p>
       </div>
       <div id="fuentes-grid" class="grid-cards"></div>
     </section>

@@ -1,4 +1,75 @@
 let turismoData = null;
+let currentLang = localStorage.getItem("guia_lang") || "es";
+
+const i18n = {
+  es: {
+    nav_regions: "Regiones",
+    nav_towns: "Pueblos Patrimonio",
+    nav_parks: "Parques Nacionales",
+    nav_sources: "Fuentes Oficiales",
+    btn_ai: "💬 Asistente IA",
+    hero_badge: "Información 100% Verificada • Fuentes Oficiales",
+    hero_title: "Descubre la magia de <span>Colombia</span>",
+    hero_desc: "Explora las 6 regiones turísticas oficiales, los 18 Pueblos Patrimonio y los Parques Nacionales Naturales con la ayuda de nuestro asistente inteligente.",
+    hero_explore: "Explorar Destinos",
+    hero_ask: "Preguntar a guIA tour",
+    sec_regions_title: "Las 6 Regiones Turísticas Oficiales",
+    sec_regions_sub: "Clasificación estratégica según ProColombia / Colombia Travel",
+    sec_towns_title: "Red Turística de Pueblos Patrimonio",
+    sec_towns_sub: "18 municipios emblemáticos reconocidos por el MinCIT y FONTUR",
+    search_placeholder: "Buscar pueblo o departamento (ej. Boyacá, Barichara)...",
+    sec_parks_title: "Parques Nacionales Naturales (Ecoturismo)",
+    sec_parks_sub: "Áreas protegidas destacadas habilitadas por Parques Nacionales Naturales de Colombia",
+    sec_rec_title: "📋 Recomendaciones Oficiales antes de viajar",
+    sec_sources_title: "Fuentes Oficiales Verificadas",
+    sec_sources_sub: "Todos los datos de este portal provienen de entidades oficiales del Estado colombiano",
+  },
+  en: {
+    nav_regions: "Regions",
+    nav_towns: "Heritage Towns",
+    nav_parks: "National Parks",
+    nav_sources: "Official Sources",
+    btn_ai: "💬 AI Assistant",
+    hero_badge: "100% Verified Information • Official Sources",
+    hero_title: "Discover the magic of <span>Colombia</span>",
+    hero_desc: "Explore the 6 official tourist regions, the 18 Heritage Towns, and the National Natural Parks with our intelligent assistant.",
+    hero_explore: "Explore Destinations",
+    hero_ask: "Ask guIA tour",
+    sec_regions_title: "The 6 Official Tourist Regions",
+    sec_regions_sub: "Strategic classification by ProColombia / Colombia Travel",
+    sec_towns_title: "Heritage Towns Tourist Network",
+    sec_towns_sub: "18 emblematic municipalities recognized by MinCIT and FONTUR",
+    search_placeholder: "Search town or department (e.g. Boyacá, Barichara)...",
+    sec_parks_title: "National Natural Parks (Ecotourism)",
+    sec_parks_sub: "Featured protected areas open for ecotourism by Parques Nacionales Naturales de Colombia",
+    sec_rec_title: "📋 Official Travel Recommendations",
+    sec_sources_title: "Verified Official Sources",
+    sec_sources_sub: "All data on this portal comes from official Colombian government institutions",
+  }
+};
+
+function applyLanguage(lang) {
+  currentLang = lang;
+  localStorage.setItem("guia_lang", lang);
+  document.documentElement.lang = lang;
+
+  const toggleBtn = document.getElementById("lang-toggle");
+  if (toggleBtn) toggleBtn.textContent = lang === "es" ? "EN" : "ES";
+
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (i18n[lang][key]) el.innerHTML = i18n[lang][key];
+  });
+
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+    const key = el.getAttribute("data-i18n-placeholder");
+    if (i18n[lang][key]) el.setAttribute("placeholder", i18n[lang][key]);
+  });
+}
+
+document.getElementById("lang-toggle").addEventListener("click", () => {
+  applyLanguage(currentLang === "es" ? "en" : "es");
+});
 
 async function loadData() {
   try {
@@ -186,4 +257,5 @@ document.querySelectorAll(".chip").forEach(chip => {
   chip.addEventListener("click", () => sendQuestion(chip.dataset.q));
 });
 
+applyLanguage(currentLang);
 loadData();
