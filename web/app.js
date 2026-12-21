@@ -92,6 +92,8 @@ function applyLanguage(lang) {
   document.querySelectorAll(".ai-suggestions .chip").forEach((chip, idx) => {
     if (chipQueries[idx]) chip.setAttribute("data-q", chipQueries[idx]);
   });
+
+  if (turismoData) renderAll();
 }
 
 document.getElementById("lang-toggle").addEventListener("click", () => {
@@ -127,18 +129,19 @@ async function loadData() {
 }
 
 function renderAll() {
+  const isEn = currentLang === "en";
   const regGrid = document.getElementById("regiones-grid");
   regGrid.innerHTML = turismoData.regiones.map(r => `
     <article class="card card-with-img">
-      ${r.imagen ? `<img src="${r.imagen}" alt="${r.nombre}" class="card-img" loading="lazy" />` : ""}
+      ${r.imagen ? `<img src="${r.imagen}" alt="${isEn && r.nombre_en ? r.nombre_en : r.nombre}" class="card-img" loading="lazy" />` : ""}
       <div class="card-body">
-        <h3>${r.nombre}</h3>
-        <div class="lema">${r.lema}</div>
-        <p>${r.descripcion}</p>
+        <h3>${isEn && r.nombre_en ? r.nombre_en : r.nombre}</h3>
+        <div class="lema">${isEn && r.lema_en ? r.lema_en : r.lema}</div>
+        <p>${isEn && r.descripcion_en ? r.descripcion_en : r.descripcion}</p>
         <div class="tags">
           ${r.destinos_principales.map(d => `<span class="tag">${d}</span>`).join("")}
         </div>
-        ${r.credito ? `<small class="img-credit">Foto: ${r.credito}</small>` : ""}
+        ${r.credito ? `<small class="img-credit">${isEn ? "Photo" : "Foto"}: ${r.credito}</small>` : ""}
       </div>
     </article>
   `).join("");

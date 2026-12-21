@@ -29,8 +29,11 @@
     {
       "id": "gran-caribe",
       "nombre": "Gran Caribe Colombiano",
+      "nombre_en": "Greater Colombian Caribbean",
       "lema": "Mucho más que sol y playa",
+      "lema_en": "Much more than sun and beach",
       "descripcion": "Combina playas paradisíacas, historia colonial, desiertos, sierras nevadas y una vibrante herencia cultural caribeña.",
+      "descripcion_en": "Combines paradisiacal beaches, colonial history, deserts, snow-capped mountains, and a vibrant Caribbean cultural heritage.",
       "destinos_principales": [
         "Cartagena de Indias (Bolívar)",
         "Santa Marta y Sierra Nevada (Magdalena)",
@@ -46,8 +49,11 @@
     {
       "id": "andes-occidentales",
       "nombre": "Andes Occidentales Colombianos",
+      "nombre_en": "Western Colombian Andes",
       "lema": "Tierra de montañas, flores y café",
+      "lema_en": "Land of mountains, flowers, and coffee",
       "descripcion": "Abarca el Paisaje Cultural Cafetero (Patrimonio de la Humanidad UNESCO) y ciudades innovadoras rodeadas de montañas.",
+      "descripcion_en": "Encompasses the Coffee Cultural Landscape (UNESCO World Heritage) and innovative cities surrounded by mountains.",
       "destinos_principales": [
         "Medellín y Antioquia",
         "Quindío (Salento, Valle de Cocora)",
@@ -62,8 +68,11 @@
     {
       "id": "andes-orientales",
       "nombre": "Andes Orientales Colombianos",
+      "nombre_en": "Eastern Colombian Andes",
       "lema": "Cumbres andinas, páramos legendarios e historia",
+      "lema_en": "Andean peaks, legendary páramos, and history",
       "descripcion": "Región marcada por la capital del país, páramos de alta montaña, cañones imponentes y pueblos coloniales.",
+      "descripcion_en": "Region marked by the nation's capital, high-mountain páramos, imposing canyons, and colonial towns.",
       "destinos_principales": [
         "Bogotá D.C.",
         "Boyacá (Villa de Leyva, Monguí, Lago de Tota, El Cocuy)",
@@ -78,8 +87,11 @@
     {
       "id": "pacifico",
       "nombre": "Pacífico Colombiano",
+      "nombre_en": "Colombian Pacific",
       "lema": "Un tesoro natural de selva y mar",
+      "lema_en": "A natural treasure of jungle and sea",
       "descripcion": "Reconocido por su profunda herencia afrodescendiente, música tradicional, selva húmeda tropical y avistamiento de ballenas jorobadas.",
+      "descripcion_en": "Renowned for its deep Afro-Colombian heritage, traditional music, tropical rainforest, and humpback whale watching.",
       "destinos_principales": [
         "Cali y Valle del Cauca (Buenaventura, Bahía Málaga)",
         "Chocó (Nuquí, Bahía Solano, PNN Utría)",
@@ -93,8 +105,11 @@
     {
       "id": "macizo-colombiano",
       "nombre": "Macizo Colombiano",
+      "nombre_en": "Colombian Massif",
       "lema": "Riqueza hídrica, arqueología y tradiciones ancestrales",
+      "lema_en": "Water richness, archaeology, and ancestral traditions",
       "descripcion": "Estrella fluvial de Colombia donde nacen los principales ríos del país, hogar de parques arqueológicos milenarios y culturas indígenas.",
+      "descripcion_en": "Colombia's fluvial star where the country's main rivers are born, home to ancient archaeological parks and indigenous cultures.",
       "destinos_principales": [
         "Huila (San Agustín, Desierto de la Tatacoa)",
         "Cauca (Popayán, Tierradentro)",
@@ -108,8 +123,11 @@
     {
       "id": "amazonia-orinoquia",
       "nombre": "Amazonía y Orinoquía Colombiana",
+      "nombre_en": "Colombian Amazon & Orinoquía",
       "lema": "Selva exuberante y sabanas infinitas",
+      "lema_en": "Lush rainforest and endless savannas",
       "descripcion": "Dos mundos naturales: los Llanos Orientales con su cultura llanera y la selva amazónica con su biodiversidad incomparable.",
+      "descripcion_en": "Two natural worlds: the Eastern Plains (Llanos) with their cowboy culture and the Amazon rainforest with unmatched biodiversity.",
       "destinos_principales": [
         "Amazonas (Leticia, Puerto Nariño, PNN Amacayacu)",
         "Meta (Caño Cristales en La Macarena, Villavicencio)",
