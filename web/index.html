@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colombia Turismo Oficial — Guía & Asistente IA</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">🇨🇴 Colombia <span>guIA</span></div>
+      <ul class="nav-links">
+        <li><a href="#regiones">Regiones</a></li>
+        <li><a href="#pueblos">Pueblos Patrimonio</a></li>
+        <li><a href="#parques">Parques Nacionales</a></li>
+        <li><a href="#fuentes">Fuentes Oficiales</a></li>
+      </ul>
+      <button id="open-chat-btn" class="btn-primary">💬 Asistente IA</button>
+    </nav>
+
+    <div class="hero-content">
+      <span class="badge">Información 100% Verificada • Fuentes Oficiales</span>
+      <h1>Descubre la magia de <span>Colombia</span></h1>
+      <p>Explora las 6 regiones turísticas oficiales, los 18 Pueblos Patrimonio y los Parques Nacionales Naturales con la ayuda de nuestro asistente inteligente.</p>
+      <div class="hero-actions">
+        <a href="#regiones" class="btn-primary">Explorar Destinos</a>
+        <button id="hero-chat-btn" class="btn-secondary">Preguntar a guIA tour</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="regiones" class="section">
+      <div class="section-header">
+        <h2>Las 6 Regiones Turísticas Oficiales</h2>
+        <p>Clasificación estratégica según ProColombia / Colombia Travel</p>
+      </div>
+      <div id="regiones-grid" class="grid-cards"></div>
+    </section>
+
+    <section id="pueblos" class="section alt-bg">
+      <div class="section-header">
+        <h2>Red Turística de Pueblos Patrimonio</h2>
+        <p>18 municipios emblemáticos reconocidos por el MinCIT y FONTUR</p>
+      </div>
+      <div class="search-bar">
+        <input type="text" id="pueblo-search" placeholder="Buscar pueblo o departamento (ej. Boyacá, Barichara)..." />
+      </div>
+      <div id="pueblos-grid" class="pueblos-grid"></div>
+    </section>
+
+    <section id="parques" class="section">
+      <div class="section-header">
+        <h2>Parques Nacionales Naturales (Ecoturismo)</h2>
+        <p>Áreas protegidas destacadas habilitadas por Parques Nacionales Naturales de Colombia</p>
+      </div>
+      <div id="parques-grid" class="grid-cards"></div>
+      <div class="recommendations-box">
+        <h3>📋 Recomendaciones Oficiales antes de viajar</h3>
+        <ul id="recomendaciones-list"></ul>
+      </div>
+    </section>
+
+    <section id="fuentes" class="section alt-bg">
+      <div class="section-header">
+        <h2>Fuentes Oficiales Verificadas</h2>
+        <p>Todos los datos de este portal provienen de entidades oficiales del Estado colombiano</p>
+      </div>
+      <div id="fuentes-grid" class="grid-cards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Repositorio abierto de Turismo en Colombia • Datos oficiales de Colombia Travel, MinCIT, FONTUR y PNNC.</p>
+  </footer>
+
+  <!-- Asistente IA Interno -->
+  <div id="ai-widget" class="ai-widget hidden">
+    <div class="ai-header">
+      <div>
+        <strong>🤖 guIA tour — Asistente IA</strong>
+        <small>Consultas en lenguaje natural</small>
+      </div>
+      <button id="close-chat-btn" aria-label="Cerrar chat">✕</button>
+    </div>
+    <div id="ai-messages" class="ai-messages">
+      <div class="msg bot">
+        ¡Hola! Soy <strong>guIA tour</strong>, tu asistente oficial de turismo en Colombia. Pregúntame sobre regiones, destinos, Pueblos Patrimonio, Parques Nacionales o recomendaciones de viaje.
+      </div>
+    </div>
+    <div class="ai-suggestions">
+      <button class="chip" data-q="¿Cuáles son las 6 regiones de Colombia?">6 Regiones</button>
+      <button class="chip" data-q="¿Qué Pueblos Patrimonio hay en Boyacá?">Pueblos en Boyacá</button>
+      <button class="chip" data-q="¿Dónde ver ballenas en Colombia?">Avistamiento de ballenas</button>
+    </div>
+    <form id="ai-form" class="ai-form">
+      <input type="text" id="ai-input" placeholder="Escribe tu consulta sobre Colombia..." autocomplete="off" required />
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <button id="floating-chat-btn" class="floating-btn" title="Abrir Asistente IA">🤖 guIA</button>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "colombia-turismo-guia",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Repositorio oficial de turismo en Colombia, sitio web con asistente IA interno y bot de Telegram guIA tour.",
+  "scripts": {
+    "bot": "node bot/index.js"
+  }
+}

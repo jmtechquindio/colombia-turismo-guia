@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "titulo": "Base de Conocimiento Oficial de Turismo en Colombia",
+    "actualizacion": "2026",
+    "fuentes_oficiales": [
+      {
+        "nombre": "Colombia Travel (ProColombia)",
+        "url": "https://colombia.travel/",
+        "descripcion": "Portal oficial de promoción turística internacional de Colombia."
+      },
+      {
+        "nombre": "Ministerio de Comercio, Industria y Turismo (MinCIT) / CITUR",
+        "url": "https://www.mincit.gov.co/",
+        "descripcion": "Entidad rectora del turismo en Colombia y Portal de Información Turística (CITUR)."
+      },
+      {
+        "nombre": "FONTUR - Red Turística de Pueblos Patrimonio",
+        "url": "https://fontur.com.co/",
+        "descripcion": "Fondo Nacional de Turismo y red oficial de los 18 Pueblos Patrimonio."
+      },
+      {
+        "nombre": "Parques Nacionales Naturales de Colombia (PNNC)",
+        "url": "https://www.parquesnacionales.gov.co/",
+        "descripcion": "Entidad encargada de las áreas protegidas y parques con vocación ecoturística."
+      }
+    ]
+  },
+  "regiones": [
+    {
+      "id": "gran-caribe",
+      "nombre": "Gran Caribe Colombiano",
+      "lema": "Mucho más que sol y playa",
+      "descripcion": "Combina playas paradisíacas, historia colonial, desiertos, sierras nevadas y una vibrante herencia cultural caribeña.",
+      "destinos_principales": [
+        "Cartagena de Indias (Bolívar)",
+        "Santa Marta y Sierra Nevada (Magdalena)",
+        "Archipiélago de San Andrés, Providencia y Santa Catalina",
+        "Barranquilla (Atlántico)",
+        "La Guajira (Cabo de la Vela y Punta Gallinas)"
+      ],
+      "experiencias": ["Sol y playa", "Cultura e historia", "Ecoturismo", "Buceo", "Gastronomía caribeña"],
+      "fuente": "https://colombia.travel/"
+    },
+    {
+      "id": "andes-occidentales",
+      "nombre": "Andes Occidentales Colombianos",
+      "lema": "Tierra de montañas, flores y café",
+      "descripcion": "Abarca el Paisaje Cultural Cafetero (Patrimonio de la Humanidad UNESCO) y ciudades innovadoras rodeadas de montañas.",
+      "destinos_principales": [
+        "Medellín y Antioquia",
+        "Quindío (Salento, Valle de Cocora)",
+        "Risaralda (Pereira, Santuario Otún Quimbaya)",
+        "Caldas (Manizales, Nevado del Ruiz)"
+      ],
+      "experiencias": ["Cultura cafetera", "Avistamiento de aves", "Turismo urbano e innovación", "Senderismo"],
+      "fuente": "https://colombia.travel/"
+    },
+    {
+      "id": "andes-orientales",
+      "nombre": "Andes Orientales Colombianos",
+      "lema": "Cumbres andinas, páramos legendarios e historia",
+      "descripcion": "Región marcada por la capital del país, páramos de alta montaña, cañones imponentes y pueblos coloniales.",
+      "destinos_principales": [
+        "Bogotá D.C.",
+        "Boyacá (Villa de Leyva, Monguí, Lago de Tota, El Cocuy)",
+        "Santander (Barichara, Cañón del Chicamocha, San Gil)",
+        "Norte de Santander (La Playa de Belén)"
+      ],
+      "experiencias": ["Historia y patrimonio", "Deportes de aventura", "Montañismo", "Gastronomía andina"],
+      "fuente": "https://colombia.travel/"
+    },
+    {
+      "id": "pacifico",
+      "nombre": "Pacífico Colombiano",
+      "lema": "Un tesoro natural de selva y mar",
+      "descripcion": "Reconocido por su profunda herencia afrodescendiente, música tradicional, selva húmeda tropical y avistamiento de ballenas jorobadas.",
+      "destinos_principales": [
+        "Cali y Valle del Cauca (Buenaventura, Bahía Málaga)",
+        "Chocó (Nuquí, Bahía Solano, PNN Utría)",
+        "Cauca (Isla Gorgona)"
+      ],
+      "experiencias": ["Avistamiento de ballenas", "Música y cultura afro", "Ecoturismo marino", "Gastronomía del Pacífico"],
+      "fuente": "https://colombia.travel/"
+    },
+    {
+      "id": "macizo-colombiano",
+      "nombre": "Macizo Colombiano",
+      "lema": "Riqueza hídrica, arqueología y tradiciones ancestrales",
+      "descripcion": "Estrella fluvial de Colombia donde nacen los principales ríos del país, hogar de parques arqueológicos milenarios y culturas indígenas.",
+      "destinos_principales": [
+        "Huila (San Agustín, Desierto de la Tatacoa)",
+        "Cauca (Popayán, Tierradentro)",
+        "Nariño (Pasto, Santuario de Las Lajas, Laguna de la Cocha)"
+      ],
+      "experiencias": ["Arqueología", "Turismo religioso", "Astroturismo", "Cultura ancestral"],
+      "fuente": "https://colombia.travel/"
+    },
+    {
+      "id": "amazonia-orinoquia",
+      "nombre": "Amazonía y Orinoquía Colombiana",
+      "lema": "Selva exuberante y sabanas infinitas",
+      "descripcion": "Dos mundos naturales: los Llanos Orientales con su cultura llanera y la selva amazónica con su biodiversidad incomparable.",
+      "destinos_principales": [
+        "Amazonas (Leticia, Puerto Nariño, PNN Amacayacu)",
+        "Meta (Caño Cristales en La Macarena, Villavicencio)",
+        "Casanare (Yopal, Pore)",
+        "Vichada (PNN El Tuparro)"
+      ],
+      "experiencias": ["Ecoturismo profundo", "Turismo comunitario indígena", "Safaris llaneros", "Observación de fauna"],
+      "fuente": "https://colombia.travel/"
+    }
+  ],
+  "pueblos_patrimonio": [
+    { "nombre": "Aguadas", "departamento": "Caldas" },
+    { "nombre": "Barichara", "departamento": "Santander" },
+    { "nombre": "Ciénaga", "departamento": "Magdalena" },
+    { "nombre": "El Jardín (Jardín)", "departamento": "Antioquia" },
+    { "nombre": "El Socorro", "departamento": "Santander" },
+    { "nombre": "Guadalajara de Buga", "departamento": "Valle del Cauca" },
+    { "nombre": "Honda", "departamento": "Tolima" },
+    { "nombre": "Jericó", "departamento": "Antioquia" },
+    { "nombre": "La Playa de Belén", "departamento": "Norte de Santander" },
+    { "nombre": "Monguí", "departamento": "Boyacá" },
+    { "nombre": "Pore", "departamento": "Casanare" },
+    { "nombre": "Salamina", "departamento": "Caldas" },
+    { "nombre": "San Juan de Girón (Girón)", "departamento": "Santander" },
+    { "nombre": "Santa Cruz de Lorica", "departamento": "Córdoba" },
+    { "nombre": "Santa Cruz de Mompox", "departamento": "Bolívar" },
+    { "nombre": "Santa Fe de Antioquia", "departamento": "Antioquia" },
+    { "nombre": "Villa de Guaduas (Guaduas)", "departamento": "Cundinamarca" },
+    { "nombre": "Villa de Leyva", "departamento": "Boyacá" }
+  ],
+  "parques_nacionales": [
+    {
+      "nombre": "PNN Tayrona",
+      "ubicacion": "Magdalena",
+      "ecosistema": "Selva húmeda, bosque seco y playas del Caribe",
+      "nota_oficial": "Suele tener cierres temporales programados por descanso ambiental y acuerdos con pueblos indígenas."
+    },
+    {
+      "nombre": "PNN Chingaza",
+      "ubicacion": "Cundinamarca y Meta",
+      "ecosistema": "Páramo y bosque altoandino",
+      "nota_oficial": "Hábitat del oso andino y fuente hídrica clave para Bogotá."
+    },
+    {
+      "nombre": "PNN El Cocuy",
+      "ubicacion": "Boyacá, Arauca y Casanare",
+      "ecosistema": "Alta montaña, glaciares y páramo",
+      "nota_oficial": "Requiere registro previo, guianza autorizada y póliza de seguro."
+    },
+    {
+      "nombre": "Santuario de Fauna y Flora Otún Quimbaya",
+      "ubicacion": "Risaralda",
+      "ecosistema": "Bosque subandino",
+      "nota_oficial": "Ideal para observación de aves y senderismo."
+    },
+    {
+      "nombre": "PNN Gorgona",
+      "ubicacion": "Cauca (Océano Pacífico)",
+      "ecosistema": "Isla oceánica, selva húmeda y arrecifes",
+      "nota_oficial": "Destino destacado para buceo y avistamiento de ballenas jorobadas."
+    },
+    {
+      "nombre": "PNN Utría",
+      "ubicacion": "Chocó",
+      "ecosistema": "Selva húmeda tropical y ensenada marina",
+      "nota_oficial": "Sala cuna de ballenas jorobadas entre julio y octubre."
+    },
+    {
+      "nombre": "PNN Amacayacu",
+      "ubicacion": "Amazonas",
+      "ecosistema": "Selva húmeda amazónica",
+      "nota_oficial": "Turismo comunitario y observación de fauna amazónica."
+    },
+    {
+      "nombre": "PNN El Tuparro",
+      "ubicacion": "Vichada",
+      "ecosistema": "Sabanas de la Orinoquía y bosques de galería",
+      "nota_oficial": "Reserva de la biosfera con raudales y gran biodiversidad."
+    }
+  ],
+  "recomendaciones_oficiales": [
+    "Verificar siempre el estado de apertura y cierres temporales en parquesnacionales.gov.co antes de viajar.",
+    "Adquirir la póliza de seguro contra accidentes y contratar guianza autorizada en parques nacionales que lo exijan.",
+    "Respetar la prohibición de plásticos de un solo uso y bloqueadores solares contaminantes en áreas protegidas.",
+    "Consultar prestadores de servicios turísticos con Registro Nacional de Turismo (RNT) vigente."
+  ]
+}
