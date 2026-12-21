@@ -155,15 +155,16 @@ function renderAll() {
       <div class="card-body">
         <h3>${p.nombre}</h3>
         <div class="lema">📍 ${p.ubicacion}</div>
-        <p><strong>Ecosistema:</strong> ${p.ecosistema}</p>
-        <p>${p.nota_oficial}</p>
-        <small class="img-credit">Foto: Wikimedia Commons (CC)</small>
+        <p><strong>${isEn ? "Ecosystem" : "Ecosistema"}:</strong> ${isEn && p.ecosistema_en ? p.ecosistema_en : p.ecosistema}</p>
+        <p>${isEn && p.nota_oficial_en ? p.nota_oficial_en : p.nota_oficial}</p>
+        <small class="img-credit">${isEn ? "Photo" : "Foto"}: Wikimedia Commons (CC)</small>
       </div>
     </article>
   `).join("");
 
   const recList = document.getElementById("recomendaciones-list");
-  recList.innerHTML = turismoData.recomendaciones_oficiales.map(rec => `<li>${rec}</li>`).join("");
+  const recs = (isEn && turismoData.recomendaciones_oficiales_en) ? turismoData.recomendaciones_oficiales_en : turismoData.recomendaciones_oficiales;
+  recList.innerHTML = recs.map(rec => `<li>${rec}</li>`).join("");
 
   const fuentesGrid = document.getElementById("fuentes-grid");
   fuentesGrid.innerHTML = turismoData.metadata.fuentes_oficiales.map(f => `
@@ -261,9 +262,15 @@ function responderConsulta(pregunta) {
     const parqueHits = turismoData.parques_nacionales.filter(p =>
       terms.some(t => norm(p.nombre).includes(t) || norm(p.ubicacion).includes(t))
     );
+    const deptoHits = (turismoData.departamentos || []).filter(d =>
+      terms.some(t => norm(d.nombre).includes(t) || norm(d.capital).includes(t) || norm(d.atractivos).includes(t))
+    );
 
-    if (regHits.length || puebloHits.length || parqueHits.length) {
+    if (deptoHits.length || regHits.length || puebloHits.length || parqueHits.length) {
       const parts = [];
+      if (deptoHits.length) {
+        parts.push((isEn ? "📍 Departments:\n" : "📍 Departamentos:\n") + deptoHits.map(d => `• ${d.nombre} (Capital: ${d.capital} | ${d.region}): ${d.atractivos}`).join("\n"));
+      }
       if (regHits.length) {
         parts.push((isEn ? "🗺️ Regions:\n" : "🗺️ Regiones:\n") + regHits.map(r => `• ${isEn && r.nombre_en ? r.nombre_en : r.nombre}: ${r.destinos_principales.join(", ")}`).join("\n"));
       }

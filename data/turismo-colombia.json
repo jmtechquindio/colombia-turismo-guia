@@ -165,57 +165,73 @@
       "nombre": "PNN Tayrona",
       "ubicacion": "Magdalena",
       "ecosistema": "Selva húmeda, bosque seco y playas del Caribe",
+      "ecosistema_en": "Rainforest, dry forest, and Caribbean beaches",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque_Nacional_Natural_Tayrona.jpg?width=900",
-      "nota_oficial": "Suele tener cierres temporales programados por descanso ambiental y acuerdos con pueblos indígenas."
+      "nota_oficial": "Suele tener cierres temporales programados por descanso ambiental y acuerdos con pueblos indígenas.",
+      "nota_oficial_en": "Often has scheduled temporary closures for environmental rest and agreements with indigenous communities."
     },
     {
       "nombre": "PNN Chingaza",
       "ubicacion": "Cundinamarca y Meta",
       "ecosistema": "Páramo y bosque altoandino",
+      "ecosistema_en": "Páramo and high-Andean forest",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque_Nacional_Natural_Chingaza.jpg?width=900",
-      "nota_oficial": "Hábitat del oso andino y fuente hídrica clave para Bogotá."
+      "nota_oficial": "Hábitat del oso andino y fuente hídrica clave para Bogotá.",
+      "nota_oficial_en": "Habitat of the Andean bear and a key water source for Bogotá."
     },
     {
       "nombre": "PNN El Cocuy",
       "ubicacion": "Boyacá, Arauca y Casanare",
       "ecosistema": "Alta montaña, glaciares y páramo",
+      "ecosistema_en": "High mountain, glaciers, and páramo",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque_Nacional_Natural_el_Cocuy.jpg?width=900",
-      "nota_oficial": "Requiere registro previo, guianza autorizada y póliza de seguro."
+      "nota_oficial": "Requiere registro previo, guianza autorizada y póliza de seguro.",
+      "nota_oficial_en": "Requires prior registration, authorized guide, and accident insurance."
     },
     {
       "nombre": "Santuario de Fauna y Flora Otún Quimbaya",
       "ubicacion": "Risaralda",
       "ecosistema": "Bosque subandino",
+      "ecosistema_en": "Sub-Andean forest",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Valle_de_Cocora,_Colombia_06.jpg?width=900",
-      "nota_oficial": "Ideal para observación de aves y senderismo."
+      "nota_oficial": "Ideal para observación de aves y senderismo.",
+      "nota_oficial_en": "Ideal for birdwatching and hiking."
     },
     {
       "nombre": "PNN Gorgona",
       "ubicacion": "Cauca (Océano Pacífico)",
       "ecosistema": "Isla oceánica, selva húmeda y arrecifes",
+      "ecosistema_en": "Oceanic island, rainforest, and coral reefs",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Islet_at_Parque_Nacional_Natural_Gorgona.jpg?width=900",
-      "nota_oficial": "Destino destacado para buceo y avistamiento de ballenas jorobadas."
+      "nota_oficial": "Destino destacado para buceo y avistamiento de ballenas jorobadas.",
+      "nota_oficial_en": "Top destination for scuba diving and humpback whale watching."
     },
     {
       "nombre": "PNN Utría",
       "ubicacion": "Chocó",
       "ecosistema": "Selva húmeda tropical y ensenada marina",
+      "ecosistema_en": "Tropical rainforest and marine inlet",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensenada_de_Utr%C3%ADa_-_Mangroven.jpg?width=900",
-      "nota_oficial": "Sala cuna de ballenas jorobadas entre julio y octubre."
+      "nota_oficial": "Sala cuna de ballenas jorobadas entre julio y octubre.",
+      "nota_oficial_en": "Humpback whale nursery between July and October."
     },
     {
       "nombre": "PNN Amacayacu",
       "ubicacion": "Amazonas",
       "ecosistema": "Selva húmeda amazónica",
+      "ecosistema_en": "Amazonian rainforest",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Amacayacu_National_Park_wikivoyage_banner.jpg?width=900",
-      "nota_oficial": "Turismo comunitario y observación de fauna amazónica."
+      "nota_oficial": "Turismo comunitario y observación de fauna amazónica.",
+      "nota_oficial_en": "Community-based tourism and Amazonian wildlife watching."
     },
     {
       "nombre": "PNN El Tuparro",
       "ubicacion": "Vichada",
       "ecosistema": "Sabanas de la Orinoquía y bosques de galería",
+      "ecosistema_en": "Orinoquía savannas and gallery forests",
       "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Eighth_Wonder_of_the_World_Tuparro_Natural_Park.jpg?width=900",
-      "nota_oficial": "Reserva de la biosfera con raudales y gran biodiversidad."
+      "nota_oficial": "Reserva de la biosfera con raudales y gran biodiversidad.",
+      "nota_oficial_en": "Biosphere reserve with river rapids and rich biodiversity."
     }
   ],
   "recomendaciones_oficiales": [
@@ -223,5 +239,45 @@
     "Adquirir la póliza de seguro contra accidentes y contratar guianza autorizada en parques nacionales que lo exijan.",
     "Respetar la prohibición de plásticos de un solo uso y bloqueadores solares contaminantes en áreas protegidas.",
     "Consultar prestadores de servicios turísticos con Registro Nacional de Turismo (RNT) vigente."
+  ],
+  "recomendaciones_oficiales_en": [
+    "Always check opening status and temporary closures at parquesnacionales.gov.co before traveling.",
+    "Purchase accident insurance and hire an authorized guide in national parks where required.",
+    "Respect the ban on single-use plastics and polluting sunscreens in protected areas.",
+    "Choose tourism service providers with an active National Tourism Registry (RNT)."
+  ],
+  "departamentos": [
+    { "nombre": "Amazonas", "capital": "Leticia", "region": "Amazonía y Orinoquía", "atractivos": "PNN Amacayacu, Puerto Nariño, Isla de los Micos" },
+    { "nombre": "Antioquia", "capital": "Medellín", "region": "Andes Occidentales", "atractivos": "Guatapé, Jardín, Jericó, Santa Fe de Antioquia, Medellín" },
+    { "nombre": "Arauca", "capital": "Arauca", "region": "Amazonía y Orinoquía", "atractivos": "PNN El Cocuy (sector oriental), cultura llanera" },
+    { "nombre": "Atlántico", "capital": "Barranquilla", "region": "Gran Caribe", "atractivos": "Carnaval de Barranquilla, Bocas de Ceniza, Puerto Colombia" },
+    { "nombre": "Bolívar", "capital": "Cartagena de Indias", "region": "Gran Caribe", "atractivos": "Ciudad Amurallada, Islas del Rosario, Santa Cruz de Mompox" },
+    { "nombre": "Boyacá", "capital": "Tunja", "region": "Andes Orientales", "atractivos": "Villa de Leyva, Monguí, Lago de Tota, PNN El Cocuy, Paipa" },
+    { "nombre": "Caldas", "capital": "Manizales", "region": "Andes Occidentales", "atractivos": "PNN Los Nevados, Aguadas, Salamina, Paisaje Cultural Cafetero" },
+    { "nombre": "Caquetá", "capital": "Florencia", "region": "Amazonía y Orinoquía", "atractivos": "Cañón del Río Hacha, PNN Serranía de Chiribiquete (sobrevuelos)" },
+    { "nombre": "Casanare", "capital": "Yopal", "region": "Amazonía y Orinoquía", "atractivos": "Pore (Pueblo Patrimonio), safaris llaneros, hatos" },
+    { "nombre": "Cauca", "capital": "Popayán", "region": "Macizo Colombiano / Pacífico", "atractivos": "Popayán, Tierradentro, PNN Isla Gorgona, Silvia" },
+    { "nombre": "Cesar", "capital": "Valledupar", "region": "Gran Caribe", "atractivos": "Festival Vallenato, Sierra Nevada, Río Guatapurí" },
+    { "nombre": "Chocó", "capital": "Quibdó", "region": "Pacífico", "atractivos": "PNN Utría, Nuquí, Bahía Solano, avistamiento de ballenas" },
+    { "nombre": "Córdoba", "capital": "Montería", "region": "Gran Caribe", "atractivos": "Santa Cruz de Lorica, San Antero, Ronda del Sinú" },
+    { "nombre": "Cundinamarca", "capital": "Bogotá D.C.", "region": "Andes Orientales", "atractivos": "Catedral de Sal de Zipaquirá, Guatavita, Guaduas, PNN Chingaza" },
+    { "nombre": "Guainía", "capital": "Inírida", "region": "Amazonía y Orinoquía", "atractivos": "Cerros de Mavecure, Estrella Fluvial de Inírida" },
+    { "nombre": "Guaviare", "capital": "San José del Guaviare", "region": "Amazonía y Orinoquía", "atractivos": "Serranía de la Lindosa, Puerta de Orión, Raudal del Guayabero" },
+    { "nombre": "Huila", "capital": "Neiva", "region": "Macizo Colombiano", "atractivos": "Parque Arqueológico San Agustín, Desierto de la Tatacoa" },
+    { "nombre": "La Guajira", "capital": "Riohacha", "region": "Gran Caribe", "atractivos": "Cabo de la Vela, Punta Gallinas, PNN Macuira, Dunas de Taroa" },
+    { "nombre": "Magdalena", "capital": "Santa Marta", "region": "Gran Caribe", "atractivos": "PNN Tayrona, Ciudad Perdida, Minca, Ciénaga" },
+    { "nombre": "Meta", "capital": "Villavicencio", "region": "Amazonía y Orinoquía", "atractivos": "Caño Cristales (La Macarena), Bioparque Los Ocarros" },
+    { "nombre": "Nariño", "capital": "Pasto", "region": "Macizo Colombiano / Pacífico", "atractivos": "Santuario de Las Lajas, Laguna de la Cocha, Carnaval de Negros y Blancos" },
+    { "nombre": "Norte de Santander", "capital": "Cúcuta", "region": "Andes Orientales", "atractivos": "La Playa de Belén, Los Estoraques, Villa del Rosario" },
+    { "nombre": "Putumayo", "capital": "Mocoa", "region": "Amazonía y Orinoquía", "atractivos": "Cascada Fin del Mundo, Valle de Sibundoy" },
+    { "nombre": "Quindío", "capital": "Armenia", "region": "Andes Occidentales", "atractivos": "Valle de Cocora, Salento, Filandia, Paisaje Cultural Cafetero" },
+    { "nombre": "Risaralda", "capital": "Pereira", "region": "Andes Occidentales", "atractivos": "SFF Otún Quimbaya, Santa Rosa de Cabal, Marsella" },
+    { "nombre": "San Andrés y Providencia", "capital": "San Andrés", "region": "Gran Caribe", "atractivos": "Mar de los siete colores, Johnny Cay, Providencia y Santa Catalina" },
+    { "nombre": "Santander", "capital": "Bucaramanga", "region": "Andes Orientales", "atractivos": "Barichara, Cañón del Chicamocha, San Gil, Girón, El Socorro" },
+    { "nombre": "Sucre", "capital": "Sincelejo", "region": "Gran Caribe", "atractivos": "Golfo de Morrosquillo, Tolú, Coveñas, Archipiélago de San Bernardo" },
+    { "nombre": "Tolima", "capital": "Ibagué", "region": "Andes Centrales", "atractivos": "Honda (Pueblo Patrimonio), Murillo, Cañón del Combeima" },
+    { "nombre": "Valle del Cauca", "capital": "Cali", "region": "Pacífico / Andes Occidentales", "atractivos": "Cali (capital de la salsa), Buga, Bahía Málaga, Lago Calima" },
+    { "nombre": "Vaupés", "capital": "Mitú", "region": "Amazonía y Orinoquía", "atractivos": "Raudal de Jirijirimo, turismo comunitario indígena" },
+    { "nombre": "Vichada", "capital": "Puerto Carreño", "region": "Amazonía y Orinoquía", "atractivos": "PNN El Tuparro, Raudal de Maipures, pesca deportiva" }
   ]
 }
