@@ -39,6 +39,8 @@
         "La Guajira (Cabo de la Vela y Punta Gallinas)"
       ],
       "experiencias": ["Sol y playa", "Cultura e historia", "Ecoturismo", "Buceo", "Gastronomía caribeña"],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Centro_historico_de_Cartagena.jpg?width=900",
+      "credito": "Wikimedia Commons (CC)",
       "fuente": "https://colombia.travel/"
     },
     {
@@ -53,6 +55,8 @@
         "Caldas (Manizales, Nevado del Ruiz)"
       ],
       "experiencias": ["Cultura cafetera", "Avistamiento de aves", "Turismo urbano e innovación", "Senderismo"],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Valle_de_Cocora,_Colombia_06.jpg?width=900",
+      "credito": "Wikimedia Commons — Bernard Gagnon (CC)",
       "fuente": "https://colombia.travel/"
     },
     {
@@ -67,6 +71,8 @@
         "Norte de Santander (La Playa de Belén)"
       ],
       "experiencias": ["Historia y patrimonio", "Deportes de aventura", "Montañismo", "Gastronomía andina"],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa_de_Leyva_-_Boyac%C3%A1.JPG?width=900",
+      "credito": "Wikimedia Commons (CC)",
       "fuente": "https://colombia.travel/"
     },
     {
@@ -80,6 +86,8 @@
         "Cauca (Isla Gorgona)"
       ],
       "experiencias": ["Avistamiento de ballenas", "Música y cultura afro", "Ecoturismo marino", "Gastronomía del Pacífico"],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque_Nacional_Natural_Tayrona.jpg?width=900",
+      "credito": "Wikimedia Commons (CC)",
       "fuente": "https://colombia.travel/"
     },
     {
@@ -93,6 +101,8 @@
         "Nariño (Pasto, Santuario de Las Lajas, Laguna de la Cocha)"
       ],
       "experiencias": ["Arqueología", "Turismo religioso", "Astroturismo", "Cultura ancestral"],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Paisaje_Valle_del_Cocora.jpg?width=900",
+      "credito": "Wikimedia Commons (CC)",
       "fuente": "https://colombia.travel/"
     },
     {
@@ -107,6 +117,8 @@
         "Vichada (PNN El Tuparro)"
       ],
       "experiencias": ["Ecoturismo profundo", "Turismo comunitario indígena", "Safaris llaneros", "Observación de fauna"],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/CA%C3%91O_CRISTALES,_EL_R%C3%8DO_DE_COLORES.jpg?width=900",
+      "credito": "Wikimedia Commons (CC)",
       "fuente": "https://colombia.travel/"
     }
   ],

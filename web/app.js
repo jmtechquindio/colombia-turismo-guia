@@ -28,12 +28,16 @@ async function loadData() {
 function renderAll() {
   const regGrid = document.getElementById("regiones-grid");
   regGrid.innerHTML = turismoData.regiones.map(r => `
-    <article class="card">
-      <h3>${r.nombre}</h3>
-      <div class="lema">${r.lema}</div>
-      <p>${r.descripcion}</p>
-      <div class="tags">
-        ${r.destinos_principales.map(d => `<span class="tag">${d}</span>`).join("")}
+    <article class="card card-with-img">
+      ${r.imagen ? `<img src="${r.imagen}" alt="${r.nombre}" class="card-img" loading="lazy" />` : ""}
+      <div class="card-body">
+        <h3>${r.nombre}</h3>
+        <div class="lema">${r.lema}</div>
+        <p>${r.descripcion}</p>
+        <div class="tags">
+          ${r.destinos_principales.map(d => `<span class="tag">${d}</span>`).join("")}
+        </div>
+        ${r.credito ? `<small class="img-credit">Foto: ${r.credito}</small>` : ""}
       </div>
     </article>
   `).join("");
