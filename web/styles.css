@@ -33,8 +33,9 @@ body {
   gap: 1rem;
 }
 
-.logo { font-size: 1.4rem; font-weight: 700; }
-.logo span { color: var(--accent); }
+.logo { font-size: 1.4rem; font-weight: 700; display: flex; align-items: center; gap: 0.6rem; }
+.logo-img { width: 38px; height: 38px; display: block; }
+.logo strong { color: var(--accent); }
 
 .nav-links {
   display: flex;
@@ -215,6 +216,8 @@ footer {
   justify-content: space-between;
   align-items: center;
 }
+.ai-header-brand { display: flex; align-items: center; gap: 0.65rem; }
+.ai-logo-img { width: 32px; height: 32px; display: block; }
 .ai-header small { display: block; font-size: 0.75rem; opacity: 0.85; }
 .ai-header button {
   background: none; border: none; color: #fff; font-size: 1.1rem; cursor: pointer;

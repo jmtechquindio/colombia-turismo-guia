@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo guIA tour">
+  <defs>
+    <linearGradient id="colGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4b400"/>
+      <stop offset="55%" stop-color="#0f4c81"/>
+      <stop offset="100%" stop-color="#0f9d58"/>
+    </linearGradient>
+  </defs>
+  <!-- Fondo circular -->
+  <circle cx="32" cy="32" r="30" fill="#0b2545" stroke="url(#colGrad)" stroke-width="3"/>
+  <!-- Pin turístico -->
+  <path d="M32 12c-8.3 0-15 6.7-15 15 0 11.2 15 25 15 25s15-13.8 15-25c0-8.3-6.7-15-15-15z" fill="url(#colGrad)"/>
+  <!-- Centro del pin (brújula / IA) -->
+  <circle cx="32" cy="27" r="7" fill="#ffffff"/>
+  <!-- Destello IA -->
+  <path d="M32 21.5l1.3 4.2 4.2 1.3-4.2 1.3L32 32.5l-1.3-4.2-4.2-1.3 4.2-1.3z" fill="#0b2545"/>
+</svg>

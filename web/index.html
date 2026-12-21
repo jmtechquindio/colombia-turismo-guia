@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Colombia Turismo Oficial — Guía & Asistente IA</title>
+  <link rel="icon" href="logo-guia-tour.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -11,7 +12,10 @@
 <body>
   <header class="hero">
     <nav class="navbar">
-      <div class="logo">🇨🇴 Colombia <span>guIA</span></div>
+      <div class="logo">
+        <img src="logo-guia-tour.svg" alt="guIA tour" class="logo-img" />
+        <span>gu<strong>IA</strong> tour</span>
+      </div>
       <ul class="nav-links">
         <li><a href="#regiones">Regiones</a></li>
         <li><a href="#pueblos">Pueblos Patrimonio</a></li>
@@ -80,9 +84,12 @@
   <!-- Asistente IA Interno -->
   <div id="ai-widget" class="ai-widget hidden">
     <div class="ai-header">
-      <div>
-        <strong>🤖 guIA tour — Asistente IA</strong>
-        <small>Consultas en lenguaje natural</small>
+      <div class="ai-header-brand">
+        <img src="logo-guia-tour.svg" alt="guIA tour" class="ai-logo-img" />
+        <div>
+          <strong>guIA tour — Asistente IA</strong>
+          <small>Consultas en lenguaje natural</small>
+        </div>
       </div>
       <button id="close-chat-btn" aria-label="Cerrar chat">✕</button>
     </div>
