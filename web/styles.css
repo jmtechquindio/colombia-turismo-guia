@@ -244,6 +244,18 @@ footer {
 }
 .ai-header-brand { display: flex; align-items: center; gap: 0.65rem; }
 .ai-logo-img { width: 32px; height: 32px; display: block; }
+.ai-header-actions { display: flex; align-items: center; gap: 0.5rem; }
+.ai-lang-btn {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ai-lang-btn:hover { background: rgba(255, 255, 255, 0.3); }
 .ai-header small { display: block; font-size: 0.75rem; opacity: 0.85; }
 .ai-header button {
   background: none; border: none; color: #fff; font-size: 1.1rem; cursor: pointer;

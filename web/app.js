@@ -73,6 +73,8 @@ function applyLanguage(lang) {
 
   const toggleBtn = document.getElementById("lang-toggle");
   if (toggleBtn) toggleBtn.textContent = lang === "es" ? "EN" : "ES";
+  const aiToggleBtn = document.getElementById("ai-lang-toggle");
+  if (aiToggleBtn) aiToggleBtn.textContent = lang === "es" ? "EN" : "ES";
 
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const key = el.getAttribute("data-i18n");
@@ -93,6 +95,9 @@ function applyLanguage(lang) {
 }
 
 document.getElementById("lang-toggle").addEventListener("click", () => {
+  applyLanguage(currentLang === "es" ? "en" : "es");
+});
+document.getElementById("ai-lang-toggle").addEventListener("click", () => {
   applyLanguage(currentLang === "es" ? "en" : "es");
 });
 

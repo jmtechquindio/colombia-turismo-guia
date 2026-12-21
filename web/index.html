@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Colombia Turismo Oficial — Guía & Asistente IA</title>
   <link rel="icon" href="logo-guia-tour.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
@@ -93,7 +93,10 @@
           <small data-i18n="ai_sub">Consultas en lenguaje natural</small>
         </div>
       </div>
-      <button id="close-chat-btn" aria-label="Cerrar chat">✕</button>
+      <div class="ai-header-actions">
+        <button id="ai-lang-toggle" class="ai-lang-btn" aria-label="Cambiar idioma">EN</button>
+        <button id="close-chat-btn" aria-label="Cerrar chat">✕</button>
+      </div>
     </div>
     <div id="ai-messages" class="ai-messages">
       <div class="msg bot" data-i18n="ai_welcome">
@@ -113,6 +116,6 @@
 
   <button id="floating-chat-btn" class="floating-btn" title="Abrir Asistente IA">🤖 guIA</button>
 
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>
