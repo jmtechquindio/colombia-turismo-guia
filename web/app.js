@@ -83,6 +83,13 @@ function applyLanguage(lang) {
     const key = el.getAttribute("data-i18n-placeholder");
     if (i18n[lang][key]) el.setAttribute("placeholder", i18n[lang][key]);
   });
+
+  const chipQueries = lang === "en"
+    ? ["What are the 6 regions of Colombia?", "Which Heritage Towns are in Boyacá?", "Where to go whale watching in Colombia?"]
+    : ["¿Cuáles son las 6 regiones de Colombia?", "¿Qué Pueblos Patrimonio hay en Boyacá?", "¿Dónde ver ballenas en Colombia?"];
+  document.querySelectorAll(".ai-suggestions .chip").forEach((chip, idx) => {
+    if (chipQueries[idx]) chip.setAttribute("data-q", chipQueries[idx]);
+  });
 }
 
 document.getElementById("lang-toggle").addEventListener("click", () => {
