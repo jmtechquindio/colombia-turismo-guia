@@ -242,7 +242,39 @@ function responderConsulta(pregunta) {
     r.experiencias.some(e => q.includes(e.toLowerCase()))
   );
   if (regionMatch) {
-    return `📍 ${regionMatch.nombre} (${regionMatch.lema})\n${regionMatch.descripcion}\n${isEn ? "Main destinations" : "Destinos principales"}: ${regionMatch.destinos_principales.join(", ")}.`;
+    return `📍 ${isEn && regionMatch.nombre_en ? regionMatch.nombre_en : regionMatch.nombre} (${isEn && regionMatch.lema_en ? regionMatch.lema_en : regionMatch.lema})\n${isEn && regionMatch.descripcion_en ? regionMatch.descripcion_en : regionMatch.descripcion}\n${isEn ? "Main destinations" : "Destinos principales"}: ${regionMatch.destinos_principales.join(", ")}.`;
+  }
+
+  // Búsqueda inteligente por municipio o departamento (normalizando tildes)
+  const norm = str => str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const nq = norm(pregunta).replace(/[¿?¡!.,]/g, "").trim();
+  const stopWords = new Set(["que", "hay", "en", "de", "la", "el", "los", "las", "para", "visitar", "turismo", "municipio", "departamento", "sobre", "what", "to", "do", "in", "about", "visit"]);
+  const terms = nq.split(/\s+/).filter(t => t.length >= 3 && !stopWords.has(t));
+
+  if (terms.length > 0) {
+    const regHits = turismoData.regiones.filter(r =>
+      terms.some(t => norm(r.nombre).includes(t) || r.destinos_principales.some(d => norm(d).includes(t)))
+    );
+    const puebloHits = turismoData.pueblos_patrimonio.filter(p =>
+      terms.some(t => norm(p.nombre).includes(t) || norm(p.departamento).includes(t))
+    );
+    const parqueHits = turismoData.parques_nacionales.filter(p =>
+      terms.some(t => norm(p.nombre).includes(t) || norm(p.ubicacion).includes(t))
+    );
+
+    if (regHits.length || puebloHits.length || parqueHits.length) {
+      const parts = [];
+      if (regHits.length) {
+        parts.push((isEn ? "🗺️ Regions:\n" : "🗺️ Regiones:\n") + regHits.map(r => `• ${isEn && r.nombre_en ? r.nombre_en : r.nombre}: ${r.destinos_principales.join(", ")}`).join("\n"));
+      }
+      if (puebloHits.length) {
+        parts.push((isEn ? "🏘️ Heritage Towns:\n" : "🏘️ Pueblos Patrimonio:\n") + puebloHits.map(p => `• ${p.nombre} (${p.departamento})`).join("\n"));
+      }
+      if (parqueHits.length) {
+        parts.push((isEn ? "🌿 National Parks:\n" : "🌿 Parques Nacionales:\n") + parqueHits.map(p => `• ${p.nombre} (${p.ubicacion})`).join("\n"));
+      }
+      return parts.join("\n\n");
+    }
   }
 
   return isEn
