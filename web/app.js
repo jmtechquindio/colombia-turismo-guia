@@ -267,6 +267,11 @@ floatBtn.addEventListener("click", () => toggleChat(true));
 openBtn.addEventListener("click", () => toggleChat(true));
 heroBtn.addEventListener("click", () => toggleChat(true));
 closeBtn.addEventListener("click", () => toggleChat(false));
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !widget.classList.contains("hidden")) {
+    toggleChat(false);
+  }
+});
 
 function sendQuestion(text) {
   const userMsg = document.createElement("div");
