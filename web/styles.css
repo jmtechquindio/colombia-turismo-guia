@@ -19,9 +19,11 @@ body {
 }
 
 .hero {
-  background: linear-gradient(135deg, #0b2545 0%, #0f4c81 60%, #136f63 100%);
+  background:
+    linear-gradient(135deg, rgba(11, 37, 69, 0.88) 0%, rgba(15, 76, 129, 0.82) 55%, rgba(19, 111, 99, 0.85) 100%),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Centro_historico_de_Cartagena.jpg?width=1400") center/cover no-repeat;
   color: #fff;
-  padding: 1.5rem 5% 5rem;
+  padding: 1.25rem 5% 5.5rem;
 }
 
 .navbar {
@@ -30,7 +32,12 @@ body {
   align-items: center;
   max-width: 1200px;
   margin: 0 auto 4rem;
-  gap: 1rem;
+  gap: 1.5rem;
+  padding: 0.65rem 1.25rem;
+  background: rgba(11, 37, 69, 0.45);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
 }
 
 .logo { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
@@ -105,9 +112,14 @@ body {
   background: var(--card);
   border-radius: var(--radius);
   padding: 1.5rem;
-  box-shadow: 0 4px 20px rgba(15, 76, 129, 0.06);
+  box-shadow: 0 6px 24px rgba(15, 76, 129, 0.07);
   border: 1px solid #e2e8f0;
   overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(15, 76, 129, 0.12);
 }
 
 .card-with-img { padding: 0; display: flex; flex-direction: column; }
