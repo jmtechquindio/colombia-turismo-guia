@@ -23,6 +23,15 @@ const i18n = {
     sec_rec_title: "📋 Recomendaciones Oficiales antes de viajar",
     sec_sources_title: "Fuentes Oficiales Verificadas",
     sec_sources_sub: "Todos los datos de este portal provienen de entidades oficiales del Estado colombiano",
+    footer_text: "Repositorio abierto de Turismo en Colombia • Datos oficiales de Colombia Travel, MinCIT, FONTUR y PNNC.",
+    ai_title: "guIA tour — Asistente IA",
+    ai_sub: "Consultas en lenguaje natural",
+    ai_welcome: "¡Hola! Soy <strong>guIA tour</strong>, tu asistente oficial de turismo en Colombia. Pregúntame sobre regiones, destinos, Pueblos Patrimonio, Parques Nacionales o recomendaciones de viaje.",
+    chip_1: "6 Regiones",
+    chip_2: "Pueblos en Boyacá",
+    chip_3: "Avistamiento de ballenas",
+    ai_placeholder: "Escribe tu consulta sobre Colombia...",
+    ai_send: "Enviar",
   },
   en: {
     nav_regions: "Regions",
@@ -45,6 +54,15 @@ const i18n = {
     sec_rec_title: "📋 Official Travel Recommendations",
     sec_sources_title: "Verified Official Sources",
     sec_sources_sub: "All data on this portal comes from official Colombian government institutions",
+    footer_text: "Open Tourism Repository for Colombia • Official data from Colombia Travel, MinCIT, FONTUR, and PNNC.",
+    ai_title: "guIA tour — AI Assistant",
+    ai_sub: "Natural language queries",
+    ai_welcome: "Hello! I'm <strong>guIA tour</strong>, your official Colombia tourism assistant. Ask me about regions, destinations, Heritage Towns, National Parks, or travel tips.",
+    chip_1: "6 Regions",
+    chip_2: "Towns in Boyacá",
+    chip_3: "Whale watching",
+    ai_placeholder: "Ask anything about Colombia...",
+    ai_send: "Send",
   }
 };
 
@@ -158,57 +176,63 @@ function renderPueblos(filter) {
 
 document.getElementById("pueblo-search").addEventListener("input", e => renderPueblos(e.target.value));
 
-// Motor de Asistente IA Interno (Búsqueda semántica sobre datos oficiales)
+// Motor de Asistente IA Interno (Búsqueda semántica bilingüe sobre datos oficiales)
 function responderConsulta(pregunta) {
-  if (!turismoData) return "Cargando base de conocimiento oficial...";
+  if (!turismoData) return currentLang === "en" ? "Loading official knowledge base..." : "Cargando base de conocimiento oficial...";
   const q = pregunta.toLowerCase();
+  const isEn = currentLang === "en";
 
   if (q.includes("region") || q.includes("regiones")) {
-    return "Según Colombia Travel, Colombia tiene 6 regiones turísticas oficiales:\n" +
+    return (isEn ? "According to Colombia Travel, Colombia has 6 official tourist regions:\n" : "Según Colombia Travel, Colombia tiene 6 regiones turísticas oficiales:\n") +
       turismoData.regiones.map((r, i) => `${i + 1}. ${r.nombre}: ${r.lema}`).join("\n");
   }
 
-  if (q.includes("pueblo") || q.includes("patrimonio")) {
+  if (q.includes("pueblo") || q.includes("patrimonio") || q.includes("town") || q.includes("heritage")) {
     const matches = turismoData.pueblos_patrimonio.filter(p =>
       q.includes(p.departamento.toLowerCase()) || q.includes(p.nombre.toLowerCase())
     );
     if (matches.length > 0) {
-      return "Pueblos Patrimonio encontrados:\n" +
+      return (isEn ? "Heritage Towns found:\n" : "Pueblos Patrimonio encontrados:\n") +
         matches.map(m => `• ${m.nombre} (${m.departamento})`).join("\n");
     }
-    return `La Red Turística de Pueblos Patrimonio (FONTUR) cuenta con ${turismoData.pueblos_patrimonio.length} municipios oficiales, entre ellos: Barichara, Villa de Leyva, Mompox, Jardín, Salento no está en la lista pero sí Aguadas y Salamina. Pregúntame por un departamento específico.`;
+    return isEn
+      ? `The Heritage Towns Tourist Network (FONTUR) includes ${turismoData.pueblos_patrimonio.length} official municipalities, such as Barichara, Villa de Leyva, Mompox, and Jardín. Ask me about a specific department.`
+      : `La Red Turística de Pueblos Patrimonio (FONTUR) cuenta con ${turismoData.pueblos_patrimonio.length} municipios oficiales, entre ellos: Barichara, Villa de Leyva, Mompox y Jardín. Pregúntame por un departamento específico.`;
   }
 
-  if (q.includes("parque") || q.includes("ecoturismo") || q.includes("naturaleza")) {
+  if (q.includes("parque") || q.includes("ecoturismo") || q.includes("naturaleza") || q.includes("park") || q.includes("nature")) {
     const match = turismoData.parques_nacionales.find(p => q.includes(p.nombre.toLowerCase().replace("pnn ", "")));
     if (match) {
-      return `🌿 ${match.nombre} (${match.ubicacion})\nEcosistema: ${match.ecosistema}\nNota oficial: ${match.nota_oficial}`;
+      return `🌿 ${match.nombre} (${match.ubicacion})\n${isEn ? "Ecosystem" : "Ecosistema"}: ${match.ecosistema}\n${isEn ? "Official note" : "Nota oficial"}: ${match.nota_oficial}`;
     }
-    return "Parques Nacionales Naturales habilitados destacados:\n" +
+    return (isEn ? "Featured National Natural Parks open for ecotourism:\n" : "Parques Nacionales Naturales habilitados destacados:\n") +
       turismoData.parques_nacionales.map(p => `• ${p.nombre} (${p.ubicacion})`).join("\n") +
-      "\n\nRecuerda verificar aperturas en parquesnacionales.gov.co.";
+      (isEn ? "\n\nAlways check park openings at parquesnacionales.gov.co." : "\n\nRecuerda verificar aperturas en parquesnacionales.gov.co.");
   }
 
-  if (q.includes("ballena")) {
-    return "🐋 El avistamiento de ballenas jorobadas se realiza en el Pacífico Colombiano (PNN Utría en Chocó, Bahía Málaga en Valle del Cauca e Isla Gorgona en Cauca), principalmente entre julio y octubre.";
+  if (q.includes("ballena") || q.includes("whale")) {
+    return isEn
+      ? "🐋 Humpback whale watching takes place on the Colombian Pacific coast (Utría National Park in Chocó, Bahía Málaga in Valle del Cauca, and Gorgona Island in Cauca), mainly from July to October."
+      : "🐋 El avistamiento de ballenas jorobadas se realiza en el Pacífico Colombiano (PNN Utría en Chocó, Bahía Málaga en Valle del Cauca e Isla Gorgona en Cauca), principalmente entre julio y octubre.";
   }
 
-  if (q.includes("fuente") || q.includes("oficial")) {
-    return "Fuentes oficiales de este portal:\n" +
+  if (q.includes("fuente") || q.includes("oficial") || q.includes("source")) {
+    return (isEn ? "Official sources for this portal:\n" : "Fuentes oficiales de este portal:\n") +
       turismoData.metadata.fuentes_oficiales.map(f => `• ${f.nombre}: ${f.url}`).join("\n");
   }
 
-  // Búsqueda general por coincidencia en regiones o destinos
   const regionMatch = turismoData.regiones.find(r =>
     r.nombre.toLowerCase().includes(q) ||
     r.destinos_principales.some(d => d.toLowerCase().includes(q)) ||
     r.experiencias.some(e => q.includes(e.toLowerCase()))
   );
   if (regionMatch) {
-    return `📍 ${regionMatch.nombre} (${regionMatch.lema})\n${regionMatch.descripcion}\nDestinos principales: ${regionMatch.destinos_principales.join(", ")}.`;
+    return `📍 ${regionMatch.nombre} (${regionMatch.lema})\n${regionMatch.descripcion}\n${isEn ? "Main destinations" : "Destinos principales"}: ${regionMatch.destinos_principales.join(", ")}.`;
   }
 
-  return "Puedo ayudarte con información oficial sobre:\n• Las 6 regiones turísticas de Colombia\n• Los 18 Pueblos Patrimonio (por ejemplo: 'Pueblos en Boyacá')\n• Parques Nacionales Naturales y ecoturismo\n• Avistamiento de ballenas, café, playas o recomendaciones oficiales.";
+  return isEn
+    ? "I can help you with official information about:\n• Colombia's 6 tourist regions\n• The 18 Heritage Towns (e.g., 'Towns in Boyacá')\n• National Natural Parks and ecotourism\n• Whale watching, coffee culture, beaches, or official travel tips."
+    : "Puedo ayudarte con información oficial sobre:\n• Las 6 regiones turísticas de Colombia\n• Los 18 Pueblos Patrimonio (por ejemplo: 'Pueblos en Boyacá')\n• Parques Nacionales Naturales y ecoturismo\n• Avistamiento de ballenas, café, playas o recomendaciones oficiales.";
 }
 
 // UI del Chat

@@ -80,7 +80,7 @@
   </main>
 
   <footer>
-    <p>Repositorio abierto de Turismo en Colombia • Datos oficiales de Colombia Travel, MinCIT, FONTUR y PNNC.</p>
+    <p data-i18n="footer_text">Repositorio abierto de Turismo en Colombia • Datos oficiales de Colombia Travel, MinCIT, FONTUR y PNNC.</p>
   </footer>
 
   <!-- Asistente IA Interno -->
@@ -89,25 +89,25 @@
       <div class="ai-header-brand">
         <img src="logo-guia-tour.svg" alt="guIA tour" class="ai-logo-img" />
         <div>
-          <strong>guIA tour — Asistente IA</strong>
-          <small>Consultas en lenguaje natural</small>
+          <strong data-i18n="ai_title">guIA tour — Asistente IA</strong>
+          <small data-i18n="ai_sub">Consultas en lenguaje natural</small>
         </div>
       </div>
       <button id="close-chat-btn" aria-label="Cerrar chat">✕</button>
     </div>
     <div id="ai-messages" class="ai-messages">
-      <div class="msg bot">
+      <div class="msg bot" data-i18n="ai_welcome">
         ¡Hola! Soy <strong>guIA tour</strong>, tu asistente oficial de turismo en Colombia. Pregúntame sobre regiones, destinos, Pueblos Patrimonio, Parques Nacionales o recomendaciones de viaje.
       </div>
     </div>
     <div class="ai-suggestions">
-      <button class="chip" data-q="¿Cuáles son las 6 regiones de Colombia?">6 Regiones</button>
-      <button class="chip" data-q="¿Qué Pueblos Patrimonio hay en Boyacá?">Pueblos en Boyacá</button>
-      <button class="chip" data-q="¿Dónde ver ballenas en Colombia?">Avistamiento de ballenas</button>
+      <button class="chip" data-i18n="chip_1" data-q="¿Cuáles son las 6 regiones de Colombia?">6 Regiones</button>
+      <button class="chip" data-i18n="chip_2" data-q="¿Qué Pueblos Patrimonio hay en Boyacá?">Pueblos en Boyacá</button>
+      <button class="chip" data-i18n="chip_3" data-q="¿Dónde ver ballenas en Colombia?">Avistamiento de ballenas</button>
     </div>
     <form id="ai-form" class="ai-form">
-      <input type="text" id="ai-input" placeholder="Escribe tu consulta sobre Colombia..." autocomplete="off" required />
-      <button type="submit">Enviar</button>
+      <input type="text" id="ai-input" data-i18n-placeholder="ai_placeholder" placeholder="Escribe tu consulta sobre Colombia..." autocomplete="off" required />
+      <button type="submit" data-i18n="ai_send">Enviar</button>
     </form>
   </div>
 
